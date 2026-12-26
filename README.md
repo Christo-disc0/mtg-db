@@ -8,6 +8,22 @@ Magic: The Gathering card database for deckbuilding with Claude. The data files 
 
 The two files join on `oracle_id`, which is the same for every printing of a card.
 
+## Decks
+`decks/fiendish-nature-pool.csv` is a pilot: the card pool of one Commander deck as a plain table, one row per card, ready for SQL. It joins to the card file on the card name.
+
+| Column | Meaning |
+|---|---|
+| `deck` | Deck the row belongs to |
+| `card` | Card name, with both faces for double-faced cards |
+| `copies_in_deck` | Copies in the current 100; 0 for candidates |
+| `tier` | 0 = the reason the deck exists, 1 = the rest of the 100, 2 = strongest candidates, 3 = deep pool |
+| `tier_source` | `confirmed` = decided by me, `proposed` = suggested by Claude and not reviewed yet |
+| `cluster` | Group of cards that do a similar job |
+| `tags` | Short labels, e.g. `GC` = Game Changer |
+| `role` | What the card does in this deck |
+
+Tiers 0 and 1 together are the deck, so their copies always add up to 100.
+
 ## Example
 ```python
 import gzip, json
