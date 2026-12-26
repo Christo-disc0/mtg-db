@@ -1,0 +1,221 @@
+deck,card,copies_in_deck,tier,tier_source,cluster,tags,role
+fiendish-nature,Ancient Silverback,1,0,confirmed,C0 originals,,6-power regenerator: big Trolls fodder that survives wipes
+fiendish-nature,Braidwood Cup,1,0,confirmed,C0 originals,,Repeatable lifegain: Dina drains
+fiendish-nature,Chime of Night,1,0,confirmed,C0 originals,,On your own fodder: host dies = destroy a nonblack creature
+fiendish-nature,Cradle Guard,1,0,confirmed,C0 originals,,Echo 4/4: skip echo and sacrifice in response = 4 cards
+fiendish-nature,Diabolic Servitude,1,0,confirmed,C0 originals,,Reanimate; sac the creature and Servitude returns to hand
+fiendish-nature,Elvish Lyrist,1,0,confirmed,C0 originals,,Sac: destroy enchantment - answers Rest in Peace / Leyline
+fiendish-nature,Expunge,1,0,confirmed,C0 originals,,Removal or cycling
+fiendish-nature,Gamekeeper,1,0,confirmed,C0 originals,,Dies: exile it to cheat a random creature from the library
+fiendish-nature,Goliath Beetle,1,0,confirmed,C0 originals,,Extra: 3-power fodder
+fiendish-nature,Heart Warden,1,0,confirmed,C0 originals,,Mana; sac: draw - death value
+fiendish-nature,Hunting Moa,1,0,confirmed,C0 originals,,Echo; counter on ETB and on death
+fiendish-nature,Marker Beetles,1,0,confirmed,C0 originals,,Death: +1/+1 to a creature; sac: draw
+fiendish-nature,No Rest for the Wicked,1,0,confirmed,C0 originals,,After a wipe everything comes back
+fiendish-nature,Pattern of Rebirth,1,0,confirmed,C0 originals,,Sac host: tutor any creature onto the battlefield
+fiendish-nature,Phyrexian Monitor,1,0,confirmed,C0 originals,,Extra: regenerating blocker
+fiendish-nature,Phyrexian Reclamation,1,0,confirmed,C0 originals,,Repeatable regrowth: long-game engine
+fiendish-nature,Plague Dogs,1,0,confirmed,C0 originals,,Death: -1/-1 sweep of small tokens; sac: draw
+fiendish-nature,Plated Spider,1,0,confirmed,C0 originals,,Extra: 4-power fodder; Shelob gives it deathtouch + ward
+fiendish-nature,Polluted Mire,1,0,confirmed,C0 originals,,Cycling land
+fiendish-nature,Rancor,1,0,confirmed,C0 originals,,Returns to hand when the host dies
+fiendish-nature,Slippery Karst,1,0,confirmed,C0 originals,,Cycling land
+fiendish-nature,Splinter,1,0,confirmed,C0 originals,,Exiles an artifact + all copies - answers Grafdigger's Cage / Tormod's Crypt
+fiendish-nature,Symbiosis,1,0,confirmed,C0 originals,,Combat trick (weakest original)
+fiendish-nature,Twisted Experiment,1,0,confirmed,C0 originals,,+3 power = +3 cards when sacrificed to the Trolls
+fiendish-nature,Victimize,1,0,confirmed,C0 originals,,"Sac 1, return 2 - best with echo creatures"
+fiendish-nature,Winding Wurm,1,0,confirmed,C0 originals,,Echo 6/6: skip echo and sacrifice = 6 cards
+fiendish-nature,Yavimaya Elder,1,0,confirmed,C0 originals,,Ramp on death; sac: draw
+fiendish-nature,Meren of Clan Nel Toth,1,1,confirmed,C1 engines,,Every death = experience; returns a creature each end step
+fiendish-nature,"Tom, Bert, and William",1,1,confirmed,C1 engines,COMMANDER,"Executioner: death = cards (power), discard = madness"
+fiendish-nature,"Varolz, the Scar-Striped",1,1,confirmed,C1 engines,,Free outlet + scavenge
+fiendish-nature,Wight of the Reliquary,1,1,confirmed,C1 engines,,Outlet for a land; grows with creature cards in GY
+fiendish-nature,"Dina, Soul Steeper",1,1,confirmed,C2 sacrifice outlets,,Outlet; lifegain = drain (Braidwood Cup)
+fiendish-nature,Golgari Rotwurm,1,1,confirmed,C2 sacrifice outlets,,Outlet with drain
+fiendish-nature,Grafted Wargear,1,1,confirmed,C2 sacrifice outlets,,Re-equip {0} = free sorcery-speed sacrifice
+fiendish-nature,Grim Backwoods,1,1,confirmed,C2 sacrifice outlets,,"Land: sac a creature, draw"
+fiendish-nature,"Jarad, Golgari Lich Lord",1,1,confirmed,C2 sacrifice outlets,,Fling outlet: finisher
+fiendish-nature,"Savra, Queen of the Golgari",1,1,confirmed,C2 sacrifice outlets,,Sac black = opponents sac; sac green = life
+fiendish-nature,Skullclamp,1,1,confirmed,C2 sacrifice outlets,,"{1} equip: -1 toughness kills small fodder, draw 2 on death"
+fiendish-nature,Skyfisher Spider,1,1,confirmed,C2 sacrifice outlets,,ETB sac: destroy nonland permanent
+fiendish-nature,Golgari Germination,1,1,confirmed,C3 death payoffs,,Saproling per nontoken death
+fiendish-nature,Reaper of the Wilds,1,1,confirmed,C3 death payoffs,,Scry on every death
+fiendish-nature,Twinblade Assassins,1,1,confirmed,C3 death payoffs,,Draw at end step if anything died
+fiendish-nature,Back for More,1,1,confirmed,C4 recursion,,Reanimate + fight
+fiendish-nature,Find // Finality,1,1,confirmed,C4 recursion,,Regrow 2 or wipe
+fiendish-nature,Golgari Thug,1,1,confirmed,C4 recursion,,Puts a creature on top of library on death; dredge
+fiendish-nature,"Grist, Voracious Larva // Grist, the Plague Swarm",1,1,confirmed,C4 recursion,,"Creature enters or is cast from your GY: pay {G} to flip into the planeswalker (Insects, mill, removal)"
+fiendish-nature,Living Death,1,1,confirmed,C4 recursion,,Mass reanimation
+fiendish-nature,Grave-Shell Scarab,1,1,confirmed,C5 graveyard fill,,Sac: draw; dredge
+fiendish-nature,Grisly Salvage,1,1,confirmed,C5 graveyard fill,,"Dig 5, rest to GY"
+fiendish-nature,Jarad's Orders,1,1,confirmed,C5 graveyard fill,,"Tutor one to hand, one to GY"
+fiendish-nature,Lotleth Troll,1,1,confirmed,C5 graveyard fill,,Discard outlet; grows
+fiendish-nature,Stinkweed Imp,1,1,confirmed,C5 graveyard fill,,Dredge 5
+fiendish-nature,Creakwood Liege,1,1,confirmed,C6 big bodies,,Black and green creatures get +1/+1 (both colours +2/+2); Worm token each upkeep
+fiendish-nature,Krosan Tusker,1,1,confirmed,C6 big bodies,,Cycle for land or 6 power
+fiendish-nature,"Shelob, Child of Ungoliant",1,1,confirmed,C6 big bodies,,Spiders get deathtouch + ward; what they kill becomes Food copies
+fiendish-nature,Verdant Force,1,1,confirmed,C6 big bodies,,7 power + saproling every upkeep
+fiendish-nature,Vhati il-Dal,1,1,confirmed,C6 big bodies,,Sets a creature's power or toughness to 1
+fiendish-nature,Weatherseed Treefolk,1,1,confirmed,C6 big bodies,,"5 power, returns to hand on death"
+fiendish-nature,Beast Within,1,1,confirmed,C9 interaction,,Answer anything
+fiendish-nature,Bitter Triumph,1,1,confirmed,C9 interaction,,Removal; discard a creature as cost
+fiendish-nature,Putrefy,1,1,confirmed,C9 interaction,,Instant removal
+fiendish-nature,Urgent Necropsy,1,1,confirmed,C9 interaction,,Multi-removal
+fiendish-nature,Zero Point Ballad,1,1,confirmed,C9 interaction,,Scalable wipe
+fiendish-nature,Deathrite Shaman,1,1,confirmed,C10 ramp & tutors,,Ramp off GY lands
+fiendish-nature,Golgari Signet,1,1,confirmed,C10 ramp & tutors,,Ramp
+fiendish-nature,Sakura-Tribe Elder,1,1,confirmed,C10 ramp & tutors,,Ramp that sacrifices itself
+fiendish-nature,Sol Ring,1,1,confirmed,C10 ramp & tutors,,Ramp
+fiendish-nature,Blooming Marsh,1,1,confirmed,C11 lands,,Dual (untapped early)
+fiendish-nature,Command Tower,1,1,confirmed,C11 lands,,Dual
+fiendish-nature,Evolving Wilds,1,1,confirmed,C11 lands,,Fetches a basic
+fiendish-nature,Festering Thicket,1,1,confirmed,C11 lands,,"Dual, cycling {2}"
+fiendish-nature,Foggy Bottom Swamp,1,1,confirmed,C11 lands,,Dual; late game sac: draw
+fiendish-nature,Forest,10,1,confirmed,C11 lands,,Basic
+fiendish-nature,Golgari Rot Farm,1,1,confirmed,C11 lands,,Bounce land: {B}{G}
+fiendish-nature,Hissing Quagmire,1,1,confirmed,C11 lands,,Dual / deathtouch creature land
+fiendish-nature,Llanowar Wastes,1,1,confirmed,C11 lands,,Dual (pain)
+fiendish-nature,Overgrown Tomb,1,1,confirmed,C11 lands,,Dual (shock)
+fiendish-nature,"Svogthos, the Restless Tomb",1,1,confirmed,C11 lands,,Land that becomes a creature as big as creatures in GY
+fiendish-nature,Swamp,7,1,confirmed,C11 lands,,Basic
+fiendish-nature,Tainted Wood,1,1,confirmed,C11 lands,,Dual with a Swamp
+fiendish-nature,Thran Quarry,1,1,confirmed,C11 lands,,Any colour while you control a creature
+fiendish-nature,Verdant Catacombs,1,1,confirmed,C11 lands,,Fetch: Swamp or Forest
+fiendish-nature,Vernal Fen,1,1,confirmed,C11 lands,,Dual
+fiendish-nature,Wastewood Verge,1,1,confirmed,C11 lands,,Dual
+fiendish-nature,Woodland Cemetery,1,1,confirmed,C11 lands,,Dual (check land)
+fiendish-nature,"Baba Lysaga, Night Witch",0,2,proposed,C2 sacrifice outlets,,"Sac up to 3 permanents with 3+ card types: drain 3, draw 3"
+fiendish-nature,"Khan, Vengeful Heart",0,2,confirmed,C2 sacrifice outlets,,One-shot outlet: draw 2 on entering
+fiendish-nature,Viscera Seer,0,2,proposed,C2 sacrifice outlets,B3,"Free outlet, scry"
+fiendish-nature,A Good Day to Die,0,3,confirmed,C3 death payoffs,,"{B} instant: +2/+0, draw when it dies this turn"
+fiendish-nature,Blood Artist,0,2,confirmed,C3 death payoffs,B3,Drain per death - win condition
+fiendish-nature,Essenceknit Scholar,0,2,proposed,C3 death payoffs,,Pest token + draw at end step if a creature of yours died
+fiendish-nature,Grand Nagus Zek,0,2,proposed,C3 death payoffs,,First other death each turn = Treasure: pays the Trolls' {1}
+fiendish-nature,"Sméagol, Helpful Guide",0,2,proposed,C3 death payoffs,,"Death each turn: Ring tempts, take a land from an opponent"
+fiendish-nature,"Dr. Leonard ""Bones"" McCoy",0,2,confirmed,C4 recursion,,"Flash: regrow a permanent, or a dying creature returns with a counter"
+fiendish-nature,Rushed Rebirth,0,2,proposed,C4 recursion,,Creature dies: tutor one with lesser MV onto the battlefield
+fiendish-nature,Generous Ent,0,2,proposed,C6 big bodies,,Forestcycling {1}: 5 power
+fiendish-nature,Solemn Simulacrum,0,2,proposed,C6 big bodies,,"ETB land, dies: draw"
+fiendish-nature,Troll of Khazad-dûm,0,2,proposed,C6 big bodies,B3,Swampcycling {1}: 6 power in GY
+fiendish-nature,"Vraska, the Cutting Glare",0,2,proposed,C9 interaction,,4/4 deathtouch; with 6+ lands destroys a permanent on ETB
+fiendish-nature,Windgrace's Judgment,0,2,proposed,C9 interaction,,Instant: one nonland permanent of EACH opponent
+fiendish-nature,Bridgeworks Battle // Tanglespan Bridgeworks,0,2,proposed,C11 lands,MDFC,Fight-style removal or a land
+fiendish-nature,Golgari Grave-Troll,0,3,proposed,C1 engines,,Enters huge with GY; dredge refills
+fiendish-nature,Altar of Dementia,0,3,proposed,C2 sacrifice outlets,B3,Free outlet that mills you by power
+fiendish-nature,Ashnod's Altar,0,3,proposed,C2 sacrifice outlets,B3,Free outlet: 2 mana per death; powers madness Emrakul
+fiendish-nature,Automated Warfare System,0,3,proposed,C2 sacrifice outlets,,"Flying artifact: on attack sac another creature/artifact, draw"
+fiendish-nature,Bloodthrone Vampire,0,3,proposed,C2 sacrifice outlets,,"Free outlet, budget"
+fiendish-nature,Brood Butcher,0,3,proposed,C2 sacrifice outlets,,Outlet + removal
+fiendish-nature,Carrion Feeder,0,3,proposed,C2 sacrifice outlets,,"Free outlet, grows"
+fiendish-nature,Doomgape,0,3,proposed,C2 sacrifice outlets,,Forced upkeep sacrifice - perfect with echo creatures
+fiendish-nature,Drooling Groodion,0,3,proposed,C2 sacrifice outlets,,Outlet (pricey activation)
+fiendish-nature,Golgari Guildmage,0,3,proposed,C2 sacrifice outlets,,Slow outlet + regrowth
+fiendish-nature,Greater Good,0,3,confirmed,C2 sacrifice outlets,B3,"Second Trolls effect: draw by power, discard 3 = madness"
+fiendish-nature,Korozda Guildmage,0,3,proposed,C2 sacrifice outlets,,Sac nontoken: saprolings by toughness
+fiendish-nature,Marrow Chomper,0,3,proposed,C2 sacrifice outlets,,Devour: mass sacrifice on ETB
+fiendish-nature,Phyrexian Altar,0,3,proposed,C2 sacrifice outlets,B3 DREAM,Free mana outlet - twin: Ashnod's Altar
+fiendish-nature,Woe Strider,0,3,proposed,C2 sacrifice outlets,,Free outlet + goat + escape
+fiendish-nature,"Yawgmoth, Thran Physician",0,3,proposed,C2 sacrifice outlets,B3,Outlet + draw + -1/-1; pricey
+fiendish-nature,Bastion of Remembrance,0,3,proposed,C3 death payoffs,,Drain per death
+fiendish-nature,"Belbe, Corrupted Observer",0,3,proposed,C3 death payoffs,,"{C}{C} per opponent who lost life, after combat"
+fiendish-nature,Cauldron of Essence,0,3,proposed,C3 death payoffs,,Drain + repeatable reanimation
+fiendish-nature,Crowded Crypt,0,3,proposed,C3 death payoffs,,Mana rock + zombies from deaths
+fiendish-nature,Fecundity,0,3,proposed,C3 death payoffs,,Draw on every death (symmetric)
+fiendish-nature,Grave Pact,0,3,proposed,C3 death payoffs,B3,Each death = opponents sacrifice
+fiendish-nature,Grim Haruspex,0,3,proposed,C3 death payoffs,,Draw per nontoken death
+fiendish-nature,"Jenova, Ancient Calamity",0,3,proposed,C3 death payoffs,B3,Grown creature dies on your turn: draw by power
+fiendish-nature,"Joel, Resolute Survivor",0,3,proposed,C3 death payoffs,,Draw once per turn when a token dies
+fiendish-nature,"Liliana, Dreadhorde General",0,3,proposed,C3 death payoffs,B3,Draw per death
+fiendish-nature,"Long Feng, Grand Secretariat",0,3,proposed,C3 death payoffs,,Counter on each creature/land death - grows fodder
+fiendish-nature,Midnight Reaper,0,3,proposed,C3 death payoffs,,Draw per nontoken death
+fiendish-nature,Moldervine Reclamation,0,3,proposed,C3 death payoffs,,Life + draw per death
+fiendish-nature,Morbid Opportunist,0,3,proposed,C3 death payoffs,,Draw once per turn
+fiendish-nature,Mortician Beetle,0,3,proposed,C3 death payoffs,,Grows on every sacrifice
+fiendish-nature,Pitiless Plunderer,0,3,proposed,C3 death payoffs,B3,Treasure per death: pays the Trolls' {1}
+fiendish-nature,Poison-Tip Archer,0,3,proposed,C3 death payoffs,,Drain on any death
+fiendish-nature,"Syr Konrad, the Grim",0,3,proposed,C3 death payoffs,,Damage on deaths/mill
+fiendish-nature,Zulaport Cutthroat,0,3,proposed,C3 death payoffs,B3,Drain per death
+fiendish-nature,Animate Dead,0,3,proposed,C4 recursion,B3,2-mana reanimation
+fiendish-nature,"Daniels, Temporal Agent",0,3,proposed,C4 recursion,,ETB returns a creature card from GY to hand
+fiendish-nature,Dread Return,0,3,proposed,C4 recursion,,Reanimate; flashback = sacrifice 3
+fiendish-nature,Eternal Witness,0,3,proposed,C4 recursion,,Regrow anything
+fiendish-nature,Footbottom Feast,0,3,proposed,C4 recursion,,Return creatures to top of library
+fiendish-nature,Golgari Findbroker,0,3,proposed,C4 recursion,,Returns a permanent card on ETB
+fiendish-nature,Haunted Crossroads,0,3,proposed,C4 recursion,,Repeatable: creature to top of library
+fiendish-nature,Honest Rutstein,0,3,proposed,C4 recursion,,Regrow + creatures cost 1 less
+fiendish-nature,Oversold Cemetery,0,3,proposed,C4 recursion,,Upkeep regrowth with 4+ creatures in GY
+fiendish-nature,Persist,0,3,proposed,C4 recursion,,2-mana reanimation of a big body
+fiendish-nature,Revival Experiment,0,3,proposed,C4 recursion,,One card of each permanent type back from GY; lose 3 life each
+fiendish-nature,Tortured Existence,0,3,proposed,C4 recursion,,Discard a creature: regrow one - repeatable filter
+fiendish-nature,Unearth,0,3,proposed,C4 recursion,,"Reanimate MV 3 or less, or cycle"
+fiendish-nature,Vigor Mortis,0,3,proposed,C4 recursion,,Reanimation
+fiendish-nature,Volrath's Stronghold,0,3,proposed,C4 recursion,,Repeatable recursion land - twin: Phyrexian Reclamation
+fiendish-nature,Buried Alive,0,3,proposed,C5 graveyard fill,,3 creatures to GY
+fiendish-nature,Captain Kathryn Janeway,0,3,proposed,C5 graveyard fill,,Extra land each turn; creatures entering explore
+fiendish-nature,Entomb,0,3,proposed,C5 graveyard fill,B3,Instant creature to GY - twin: Buried Alive
+fiendish-nature,"Lluwen, Imperfect Naturalist",0,3,proposed,C5 graveyard fill,,"Mill 4, keep one on top"
+fiendish-nature,Old Rutstein,0,3,proposed,C5 graveyard fill,,Mill 1 each upkeep + token
+fiendish-nature,Old Stickfingers,0,3,proposed,C5 graveyard fill,,Mill until X creatures
+fiendish-nature,Satyr Wayfinder,0,3,proposed,C5 graveyard fill,,"Mill 4, keep a land"
+fiendish-nature,Skull Prophet,0,3,proposed,C5 graveyard fill,,Mana or mill 2
+fiendish-nature,Stitcher's Supplier,0,3,proposed,C5 graveyard fill,,Mill 3 on ETB and death
+fiendish-nature,Temporal Conqueror,0,3,proposed,C5 graveyard fill,,"Mill 3, return a land from GY or make a Treasure"
+fiendish-nature,Vile Entomber,0,3,proposed,C5 graveyard fill,,Tutor a creature to GY
+fiendish-nature,Wand of Vertebrae,0,3,proposed,C5 graveyard fill,,Mill + shuffle back (graveyard insurance)
+fiendish-nature,Agonasaur Rex,0,3,proposed,C6 big bodies,,8/8 for 5 with cycling
+fiendish-nature,Anticausal Vestige,0,3,proposed,C6 big bodies,,Big body that draws when it leaves
+fiendish-nature,Archfiend of Ifnir,0,3,proposed,C6 big bodies,,"Cycling payoff (Polluted Mire, Slippery Karst, Expunge)"
+fiendish-nature,Faunsbane Troll,0,3,proposed,C6 big bodies,,5/5 trample with Role; sac the Role to fight
+fiendish-nature,"Glissa, Herald of Predation",0,3,proposed,C6 big bodies,,Incubator tokens every combat - built for Phyrexians
+fiendish-nature,Gluttonous Troll,0,3,proposed,C6 big bodies,,Food per opponent (artifacts for Baba Lysaga)
+fiendish-nature,"Hogaak, Arisen Necropolis",0,3,proposed,C6 big bodies,,8/8 cast with the graveyard
+fiendish-nature,"Nemata, Primeval Warden",0,3,proposed,C6 big bodies,,Exiles their dying creatures = Saprolings; sac 2: draw
+fiendish-nature,Overlord of the Balemurk,0,3,proposed,C6 big bodies,B3,Mill 4 + return a creature
+fiendish-nature,"Polukranos, Unchained",0,3,proposed,C6 big bodies,,Big body + removal
+fiendish-nature,Rune-Scarred Demon,0,3,proposed,C6 big bodies,,6 power + tutor
+fiendish-nature,The Swarmweaver,0,3,proposed,C6 big bodies,,Two flying Insect tokens; delirium deathtouch
+fiendish-nature,"Thrun, Breaker of Silence",0,3,proposed,C6 big bodies,,"5/5 trample, hard to remove, still sacrificable"
+fiendish-nature,Titanoth Rex,0,3,proposed,C6 big bodies,,11/11 with cycling
+fiendish-nature,Woodfall Primus,0,3,proposed,C6 big bodies,,"Persist 6/6, removal on ETB"
+fiendish-nature,Big Game Hunter,0,3,proposed,C7 madness & discard,,Kill power 4+ for {B}
+fiendish-nature,Call to the Netherworld,0,3,proposed,C7 madness & discard,,Free regrowth when discarded
+fiendish-nature,Dark Withering,0,3,proposed,C7 madness & discard,,Removal for {B} when discarded
+fiendish-nature,"Emrakul, the World Anew",0,3,proposed,C7 madness & discard,,Madness six {C} (Ashnod's Altar): steal a board
+fiendish-nature,Shadowgrange Archfiend,0,3,proposed,C7 madness & discard,,8/4 edict for {2}{B} + 8 life
+fiendish-nature,Wild Mongrel,0,3,proposed,C7 madness & discard,,Free discard outlet
+fiendish-nature,Argothian Enchantress,0,3,proposed,C8 enchantments,,Draw on enchantment cast
+fiendish-nature,Eidolon of Blossoms,0,3,proposed,C8 enchantments,,Draw on enchantment ETB
+fiendish-nature,Enchantress's Presence,0,3,proposed,C8 enchantments,,Draw on enchantment cast
+fiendish-nature,Setessan Champion,0,3,proposed,C8 enchantments,,Rancor re-cast = counter + draw
+fiendish-nature,Abrupt Decay,0,3,proposed,C9 interaction,,Uncounterable removal
+fiendish-nature,Damnation,0,3,proposed,C9 interaction,,"Wipe, then No Rest for the Wicked"
+fiendish-nature,Gaze of Granite,0,3,proposed,C9 interaction,,X wipe of nonland permanents (yours too)
+fiendish-nature,Glissa Sunslayer,0,3,proposed,C9 interaction,,Removal engine
+fiendish-nature,Golgari Charm,0,3,proposed,C9 interaction,,Sweep / enchantment / regenerate all
+fiendish-nature,Pernicious Deed,0,3,proposed,C9 interaction,B3,Wipe - twin: Damnation
+fiendish-nature,Royal Assassin,0,3,proposed,C9 interaction,,Repeatable removal
+fiendish-nature,Snuff Out,0,3,proposed,C9 interaction,,Free removal
+fiendish-nature,Status // Statue,0,3,proposed,C9 interaction,,1-mana deathtouch trick or 4-mana instant removal
+fiendish-nature,Veil of Summer,0,3,proposed,C9 interaction,,Protection
+fiendish-nature,"Vraska, Golgari Queen",0,3,proposed,C9 interaction,,Sac a permanent: draw; removal
+fiendish-nature,Witherbloom Command,0,3,proposed,C9 interaction,,Two of: mill 3 + land / kill MV 2 or less / -3/-1 / drain 2
+fiendish-nature,Arcane Signet,0,3,proposed,C10 ramp & tutors,,Ramp
+fiendish-nature,Deathbloom Ritualist,0,3,proposed,C10 ramp & tutors,,Mana = creature cards in GY
+fiendish-nature,Demonic Tutor,0,3,proposed,C10 ramp & tutors,GC B3 DREAM,Twin: Final Parting
+fiendish-nature,Elves of Deep Shadow,0,3,proposed,C10 ramp & tutors,,Ramp
+fiendish-nature,Final Parting,0,3,proposed,C10 ramp & tutors,,"Tutor one to hand, one to GY - Demonic Tutor twin"
+fiendish-nature,Llanowar Elves,0,3,proposed,C10 ramp & tutors,,Ramp
+fiendish-nature,Lotus Petal,0,3,proposed,C10 ramp & tutors,,Fast mana
+fiendish-nature,Mox Diamond,0,3,proposed,C10 ramp & tutors,GC,Planned for Slivers; here only nice to have
+fiendish-nature,Natural Order,0,3,proposed,C10 ramp & tutors,GC B3 DREAM,Twin: Pattern of Rebirth
+fiendish-nature,Survival of the Fittest,0,3,proposed,C10 ramp & tutors,GC B3 DREAM,Twin: Worldly Tutor / Vile Entomber
+fiendish-nature,Worldly Tutor,0,3,proposed,C10 ramp & tutors,GC B3,Tutor any creature: Gamekeeper / Emrakul / big body
+fiendish-nature,Barren Moor,0,3,proposed,C11 lands,,Cycling land
+fiendish-nature,Bojuka Bog,0,3,proposed,C11 lands,,Graveyard hate vs opponents
+fiendish-nature,Deathcap Glade,0,3,proposed,C11 lands,,Dual
+fiendish-nature,High Market,0,3,proposed,C11 lands,,Land outlet
+fiendish-nature,Phyrexian Tower,0,3,proposed,C11 lands,DREAM,Twin: Grim Backwoods / High Market
+fiendish-nature,"Takenuma, Abandoned Mire",0,3,proposed,C11 lands,,Land that mills 3 + regrows
+fiendish-nature,Terramorphic Expanse,0,3,proposed,C11 lands,,Fetch
+fiendish-nature,Tranquil Thicket,0,3,proposed,C11 lands,,Cycling land
+fiendish-nature,Underground Mortuary,0,3,proposed,C11 lands,,Dual + surveil
